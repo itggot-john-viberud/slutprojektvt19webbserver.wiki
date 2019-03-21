@@ -18,9 +18,11 @@
 * Profil sida
 
 3. Funktionalitet (med sekvensdiagram)
+
 Coming soon
 
 4. Arkitektur (Beskriv filer mappar)
+
 Coming soon
 
 5. (Databas med ER-diagram)
