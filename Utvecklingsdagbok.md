@@ -1,3 +1,21 @@
+# 2019-04-04
+
+## Vad har jag gjort?
+* Skriva och lägga upp bilder i ett rum
+* ta bort ett medelande
+* nästan klar med en edit av medelenade
+
+## Problem?
+* Fick att man begärde sidan 2 gånger, vilket skapade problem med sessions
+
+
+## Vad jag ska göra nästan gång?
+* Göra klart edit
+* Göra så man kan skapa rum
+* Om jag hinner, göra så att en admin kan ta bort andras medelanden
+
+
+
 # 2019-03-28
 
 ## Vad har jag gjort?
