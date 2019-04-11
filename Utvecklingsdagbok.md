@@ -1,3 +1,23 @@
+# 2019-04-011
+
+## Vad har jag gjort?
+* Göra klart edit
+* Göra så man kan skapa rum
+* websocket så man kan skicka medelanden, men bild funkar inte
+
+## Problem?
+* Fixa med websocket
+* Hittar inte ett sätt så en bild läggs upp via websocket
+
+
+## Vad jag ska göra nästan gång?
+* Bild på websocket
+* Bjuda in till rum
+* Tidöver, Edit och delete funktion på websocketen
+
+
+
+
 # 2019-04-04
 
 ## Vad har jag gjort?
