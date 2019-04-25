@@ -1,3 +1,19 @@
+# 2019-04-25
+
+## Vad har jag gjort?
+* JSON format
+* Edit i websocketen
+
+## Problem?
+* JSON, då det vara java
+
+
+## Vad jag ska göra nästan gång?
+* delete funktion på websocketen
+* Bjuda in till rum
+
+
+
 # 2019-04-11
 
 ## Vad har jag gjort?
