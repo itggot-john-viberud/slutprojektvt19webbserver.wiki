@@ -1,6 +1,23 @@
 # 2019-04-25
 
 ## Vad har jag gjort?
+* delete funktion på websocketen
+* Bjuda in till rum
+
+## Problem?
+* Inga märkvärdiga
+
+
+## Vad jag ska göra nästan gång?
+* Göra så att man kan se medlemarna
+* Göra så att man kan lägga till bild som inte kommer i websocketen
+* Profilbild
+* Göra koden mer lätt läst
+* Säkerhet
+
+# 2019-04-25
+
+## Vad har jag gjort?
 * JSON format
 * Edit i websocketen
 
